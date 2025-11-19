@@ -1,0 +1,19 @@
+# --- IDEA Ignorar archivos de base de datos y temporales ---
+*.IMD
+*.imd
+*.idx
+*.RDX
+*.rdx
+*.mult
+*.LCK
+Project.lock
+ProjectOverview.db
+*.bak
+
+# --- Python ---
+__pycache__/
+*.pyc
+
+# --- Sistema ---
+Thumbs.db
+.DS_Store

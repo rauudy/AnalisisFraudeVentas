@@ -1,0 +1,21 @@
+ID_Usuario,Nombre,Pais,Tipo_Cliente,Limite_Credito
+101,Roberto Gomez,Mexico,VIP,15000
+102,Carlos Santana,Colombia,Regular,5000
+103,Ana Torres,Argentina,VIP,12000
+104,John Smith,USA,Corporativo,50000
+105,Lucia Mendez,España,Regular,3000
+106,Takeshi K.,Japon,Corporativo,45000
+107,Maria Ruiz,Mexico,Regular,4000
+108,Pedro Pascal,Chile,VIP,10000
+109,Sofia Chen,China,Corporativo,60000
+110,Ahmed Al-Farsi,UAE,VIP,25000
+111,Elena Petrova,Rusia,Regular,3500
+112,David Wilson,Canada,VIP,18000
+113,Luis Hernandez,Mexico,Regular,2800
+114,Kenji Tanaka,Japon,Corporativo,55000
+115,Fatima Zahra,Marruecos,Regular,2000
+116,Giuseppe Rossi,Italia,VIP,22000
+117,Wei Zhang,China,Corporativo,48000
+118,Isabella Costa,Brasil,Regular,3200
+119,Mohammed Patel,India,VIP,16000
+120,Emma Johnson,UK,Corporativo,52000

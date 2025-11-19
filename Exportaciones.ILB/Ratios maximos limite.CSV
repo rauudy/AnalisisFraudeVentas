@@ -1,0 +1,11 @@
+"ID_TRANSACCION";"ID_USUARIO";"FECHA";"HORA";"MONTO";"CONCEPTO";"NOMBRE";"PAIS";"TIPO_CLIENTE";"LIMITE_CREDITO";"RATIO_USO_CREDITO";"IVA";"MES"
+"TRX050";105;"20231111";"02:20:00";2985;"Gastos Representacion";"Lucia Mendez";"España";"Regular";3000;1.00;358.20;11
+"TRX016";105;"20231012";"04:00:00";2999;"Regalos Cliente";"Lucia Mendez";"España";"Regular";3000;1.00;359.88;10
+"TRX008";105;"20231005";"23:59:00";2999;"Compra Varios";"Lucia Mendez";"España";"Regular";3000;1.00;359.88;10
+"TRX041";105;"20231102";"05:15:00";2960;"Utiles Varios";"Lucia Mendez";"España";"Regular";3000;0.99;355.20;11
+"TRX035";105;"20231027";"00:45:00";2975;"Material Publicitario";"Lucia Mendez";"España";"Regular";3000;0.99;357.00;10
+"TRX026";105;"20231020";"01:30:00";2980;"Suministros Oficina";"Lucia Mendez";"España";"Regular";3000;0.99;357.60;10
+"TRX038";102;"20231030";"03:25:00";4925;"Consultoria Externa";"Carlos Santana";"Colombia";"Regular";5000;0.99;591.00;10
+"TRX023";102;"20231018";"03:10:00";4950;"Consultoria Externa";"Carlos Santana";"Colombia";"Regular";5000;0.99;594.00;10
+"TRX047";102;"20231108";"04:05:00";4875;"Consultoria Externa";"Carlos Santana";"Colombia";"Regular";5000;0.98;585.00;11
+"TRX011";102;"20231008";"03:05:00";4900;"Consultoria Externa";"Carlos Santana";"Colombia";"Regular";5000;0.98;588.00;10
